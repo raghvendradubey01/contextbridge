@@ -4,6 +4,10 @@
 
 ContextBridge is a local-first Chrome Extension Manifest V3 prototype that helps people carry selected project context between AI conversations.
 
+## Demo video
+
+Watch the ContextBridge project overview: https://youtu.be/g9InLv8sjTw
+
 ## The problem
 
 AI conversations are isolated. When work moves across chats or a user starts a fresh conversation, project goals, decisions, constraints, and progress often have to be explained again.
