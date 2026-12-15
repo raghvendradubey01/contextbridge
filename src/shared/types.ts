@@ -1,1 +1,14 @@
-export type SavedChat = { id: string; title: string; text: string; createdAt: number; source: string; };\nexport type Project = { id: string; name: string; createdAt: number; chats: SavedChat[]; };\n
+export type SavedChat = {
+  id: string;
+  title: string;
+  text: string;
+  createdAt: number;
+  source: string;
+};
+
+export type Project = {
+  id: string;
+  name: string;
+  createdAt: number;
+  chats: SavedChat[];
+};
