@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "name": "ContextBridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Carry project context between AI conversations.",
-  "permissions": ["storage", "activeTab"],
+  "permissions": ["storage", "activeTab", "scripting"],
   "host_permissions": [
     "https://chatgpt.com/*",
     "https://chat.openai.com/*",
