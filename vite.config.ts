@@ -1,0 +1,1 @@
+import { defineConfig } from "vite";\nimport { resolve } from "node:path";\nexport default defineConfig({ build: { outDir: "dist", emptyOutDir: true, rollupOptions: { input: { popup: resolve(__dirname, "index.html"), content: resolve(__dirname, "src/content.ts") }, output: { entryFileNames: (chunk) => chunk.name === "popup" ? "assets/popup.js" : "[name].js" } } } });\n
